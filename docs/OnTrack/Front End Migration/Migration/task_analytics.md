@@ -42,4 +42,3 @@ before commenting analytics.coffee file and depenency in config.coffee
 2. Clean Up Dependencies:
     Remove doubtfire.config.analytics from config.coffee.
     Delete any references to angulartics or $analyticsProvider in doubtfire-angularjs.module.ts.
-

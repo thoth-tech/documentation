@@ -101,4 +101,3 @@ Whether they are ready for integration into SplashKit, is another question entir
 - [gpiod/libgpiod additional information](https://docs.kernel.org/userspace-api/gpio/chardev.html) 
   - Note: libgpiod is the library provided by the kernel to interact with the linux GPIO character device.
 - [Additional Linux Kernel GPIO drivers](https://docs.kernel.org/driver-api/gpio/drivers-on-gpio.html)
-
